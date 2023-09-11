@@ -1,0 +1,11 @@
+# Using functions
+- I like to think of a function as a "magic spell" we use to make something happen
+- We can use functions to do things like:
+    - Print something to the screen
+    - Get input from the user
+    - Do math
+    - And much more!
+- When using a function, it always looks like    `function_name()` or `function_name(stuff)` or even something like `function_name(a1, b2, c3)`
+  - Note we say the name of the function
+  - parentheses `()` come right after the name (***NO SPACES!!***)
+  - if the function needs extra "info" to do its job, that info goes in the parens
