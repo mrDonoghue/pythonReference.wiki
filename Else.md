@@ -1,6 +1,6 @@
 # else
-* an else statement is used to execute code if the **condition** of an [if statement](If.md) is **False**
-* an else statement can also be used in combination with an [if statement](If.md) and some number of [elif statements](Elif.md) to execute code if none of the conditions are True
+* an else statement is used to execute code if the **condition** of an [if statement](If) is **False**
+* an else statement can also be used in combination with an [if statement](If.md) and some number of [elif statements](Elif) to execute code if none of the conditions are True
 * an else statement cannot exist by itself and must "attach" to an if statement
 
 ## Syntax
@@ -18,7 +18,7 @@ after_body # code that runs no matter what
 * there must be at least one line in the else body
 
 ## Interpretation
-* the `condition` should be a [boolean expression](Boolean_Expressions.md)
+* the `condition` should be a [boolean expression](Boolean_Expressions)
 * the `if` body executes only when `condition` evaluates to `True`
 * the `else` body executes only when `condition` evaluates to `False`
 * in either case, code execution continues with the next line of code that is the same indentation as the `if` and `else` headers

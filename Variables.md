@@ -1,9 +1,9 @@
 # Variables
-* a variable is a name that refers to a [value](Values.md)
+* a variable is a name that refers to a [value](Values)
 * the value a variable refers to can change
 * I think of variables as little boxes that store an arrow pointing at a value
-* variables are created or changed using [assignment statements](Assignment_Statements.md)
-* variables are used in [expressions](Expressions.md) to refer to the value they store
+* variables are created or changed using [assignment statements](Assignment_Statements)
+* variables are used in [expressions](Expressions) to refer to the value they store
 
 ## Rules
 * variable names can only contain letters, numbers, and underscores

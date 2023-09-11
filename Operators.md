@@ -3,5 +3,5 @@
 * `+` adds two numbers or combines two strings
 * `-` subtracts two numbers
 * `*` multiplies two numbers
-* `/` divides two numbers (always produces a [float](Types.md))
+* `/` divides two numbers (always produces a [float](Types))
 

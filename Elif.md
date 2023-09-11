@@ -21,7 +21,7 @@ else:
 * after all the `elif`s an `if` can have 0 or 1 `else`s
   
 ## Interpretation
-* the `condition`s should be [boolean expressions](Boolean_Expressions.md)
+* the `condition`s should be [boolean expressions](Boolean_Expressions)
 * first the `if` condition is evaluated
 * if it's `True` the `if` body runs and *all* of that if's `elif`s and `else` are skipped
 * if the first condition is `False`, the if body is skipped and the next `elif` condition is evaluated

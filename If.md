@@ -14,7 +14,7 @@ after_body # code that runs no matter what
 * the body must have at least one line
 
 ## Interpretation
-* the `condition` should be a [boolean expression](Boolean_Expressions.md)
+* the `condition` should be a [boolean expression](Boolean_Expressions)
 * the body executes only when `condition` evaluates to `True`
 * in either case, code execution continues after the if statement
 

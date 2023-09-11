@@ -8,7 +8,7 @@
 
 
 ## Notes
-- every [value](Values.md) has a type
+- every [value](Values) has a type
 - the type of a value determines what we can do with it and how it interacts with other values
 - the type of a value is like the "kind" of value it is
 
