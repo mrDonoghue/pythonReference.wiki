@@ -1,23 +1,23 @@
 # MrD's Python reference
 
 ## Basics
-* [Using Functions](Using_Functions.md)
-* [Expressions](Expressions.md)
-  * [Literals](Literals.md)
-  * [Operators](Operators.md)
-  * [Function Calls](Function_Calls.md)
-* [Values](Values.md)
-  * [Types](Types.md)
-* [Variables](Variables.md)
-  * [Assignment Statements](Assignment_Statements.md)
-* [Conditonals](Conditionals.md)
-  * [If](If.md)
-  * [Boolean Expressions](Boolean_Expressions.md)
-  * [Else](Else.md)
-  * [Elif](Elif.md)
+* [Using Functions](Using_Functions)
+* [Expressions](Expressions)
+  * [Literals](Literals)
+  * [Operators](Operators)
+  * [Function Calls](Function_Calls)
+* [Values](Values)
+  * [Types](Types)
+* [Variables](Variables)
+  * [Assignment Statements](Assignment_Statements)
+* [Conditonals](Conditionals)
+  * [If](If)
+  * [Boolean Expressions](Boolean_Expressions)
+  * [Else](Else)
+  * [Elif](Elif)
 * 
 
 ## Code snippets
-* [Hello world](HelloWorld.md)
+* [Hello world](HelloWorld)
 * 
 
